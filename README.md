@@ -216,18 +216,26 @@ Example:
 
 **Project: HackMate**
 
-| Name | Role |
+## 👥 Team Members & Contributions
+
+| Team Member | Contribution |
 |---|---|
-| Aryan Rohada | UI/UX Design & Frontend Development |
-| [Member 2] | [Contribution] |
-| [Member 3] | [Contribution] |
-| [Member 4] | [Contribution] |
+| **Aryan Rohada** | UI/UX Design, Frontend Development, Website Structure, Component Integration and Project Coordination |
+| **Prajakta Mahadik** | Research, Feature Planning, Content Organization and Documentation |
+| **Avanti Kannawar** | UI Design Support, User Experience Research and Feature Suggestions |
+| **Rutuja Chambhare** | Testing, Documentation Support, Presentation and Project Validation |
+
+### Team Collaboration
+
+All team members contributed to planning, discussing ideas, and developing HackMate. We worked collaboratively to create a platform that helps students find suitable teammates for hackathons and encourages innovation through teamwork.
 
 ## 🔗 Project Links
 
-- **Live Website:** [Add Vercel URL]
-- **GitHub Repository:** [Add GitHub URL]
-- **Demo Video:** [Add Demo Video URL]
+- **Live Website:** https://vercel.com/aryanrohada38-6461/hackmate/CLdYPsqYCG3MPZm5BWz2AZyz3b4r
+- **GitHub Repository:** https://github.com/aryanrohada/hackmate/edit/main/README.md
+  
+
+
 
 ## 🙌 Acknowledgements
 
