@@ -1,5 +1,5 @@
-# hackmate
-# 🚀 HackMate – Find Your Perfect Hackathon Teammates
+
+# HackMate – Find Your Perfect Hackathon Teammates
 
 <p align="center">
   <strong>Connect. Collaborate. Create.</strong>
@@ -11,7 +11,7 @@
 
 ---
 
-## 📌 About the Project
+## About the Project
 
 HackMate is a student-focused platform designed to make finding teammates for hackathons easier and more accessible.
 
@@ -21,7 +21,7 @@ HackMate bridges this gap by providing a common platform where students can show
 
 Our goal is to create an ecosystem that encourages collaboration, networking, innovation, and participation in hackathons.
 
-## 🎯 Problem Statement
+##  Problem Statement
 
 Students often face difficulties finding suitable teammates for hackathons because:
 
@@ -32,7 +32,7 @@ Students often face difficulties finding suitable teammates for hackathons becau
 - Last-minute team formation can be stressful.
 - Students with good ideas may miss hackathons because they cannot build a team.
 
-## 💡 Our Solution
+##  Our Solution
 
 HackMate provides a centralized platform where students can discover potential teammates based on their technical skills, interests, experience, and collaboration preferences.
 
@@ -40,33 +40,33 @@ Instead of depending only on friends or college groups, students can explore a w
 
 HackMate aims to make team formation simpler, faster, and more inclusive.
 
-## ✨ Key Features
+##  Key Features
 
-### 👤 Student Profiles
+###  Student Profiles
 - Create a personal student profile.
 - Showcase technical and non-technical skills.
 - Highlight interests and areas of expertise.
 - Display experience and project information.
 
-### 🤝 Find Teammates
+###  Find Teammates
 - Discover students looking for hackathon teammates.
 - Explore people with complementary skill sets.
 - Find potential collaborators based on interests.
 - Connect with like-minded innovators.
 
-### 🏆 Hackathon Collaboration
+###  Hackathon Collaboration
 - Find teammates for upcoming hackathons.
 - Discover students interested in specific domains.
 - Build balanced teams with different skill sets.
 - Encourage cross-department collaboration.
 
-### 🌐 User Experience
+###  User Experience
 - Clean and modern interface.
 - Easy navigation.
 - Responsive design.
 - Simple and accessible platform for students.
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Technology | Purpose |
 |---|---|
@@ -80,7 +80,7 @@ HackMate aims to make team formation simpler, faster, and more inclusive.
 
 *The technology list should be updated according to the actual implementation.*
 
-## ⚙️ How HackMate Works
+##  How HackMate Works
 
 1. A student visits the HackMate platform.
 2. The student creates or accesses their profile.
@@ -90,7 +90,7 @@ HackMate aims to make team formation simpler, faster, and more inclusive.
 6. They connect and collaborate to form a team.
 7. They work together and participate in hackathons.
 
-## 🔄 Application Workflow
+##  Application Workflow
 
 ```mermaid
 flowchart TD
@@ -103,7 +103,7 @@ flowchart TD
     G --> H[Participate in Hackathons]
 ```
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 HackMate/
@@ -127,7 +127,7 @@ HackMate/
 
 *Update this structure to match the actual repository.*
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -135,73 +135,8 @@ HackMate/
 - npm
 - Git
 
-### 1. Clone the Repository
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-### 2. Navigate to the Project Folder
-
-```bash
-cd HackMate
-```
-
-### 3. Install Dependencies
-
-```bash
-npm install
-```
-
-### 4. Configure Environment Variables
-
-If your project uses external services such as Supabase, create a `.env` file and add the required credentials.
-
-```env
-VITE_SUPABASE_URL=YOUR_SUPABASE_URL
-VITE_SUPABASE_ANON_KEY=YOUR_SUPABASE_ANON_KEY
-```
-
-Never upload private credentials or `.env` files to GitHub.
-
-### 5. Start the Development Server
-
-```bash
-npm run dev
-```
-
-Open the local URL displayed in your terminal.
-
-### 6. Build for Production
-
-```bash
-npm run build
-```
-
-## 📸 Screenshots
-
-Add screenshots of your actual HackMate application.
-
-Suggested screenshots:
-
-- Landing Page
-- Student Profile
-- Discover Teammates
-- Student Cards
-- Team Formation / Collaboration
-- Login and Registration
-
-Store the images in a `screenshots/` directory.
-
-Example:
-
-```markdown
-![Home Page](screenshots/home.png)
-![Discover Teammates](screenshots/discover.png)
-![Student Profile](screenshots/profile.png)
-```
-
-## 🔮 Future Scope
+##  Future Scope
 
 - AI-powered teammate recommendations.
 - Skill-based compatibility matching.
@@ -212,11 +147,11 @@ Example:
 - Hackathon participation tracking.
 - Ratings and collaboration feedback.
 
-## 👥 Team Members
+##  Team Members
 
 **Project: HackMate**
 
-## 👥 Team Members & Contributions
+##  Team Members & Contributions
 
 | Team Member | Contribution |
 |---|---|
@@ -229,7 +164,7 @@ Example:
 
 All team members contributed to planning, discussing ideas, and developing HackMate. We worked collaboratively to create a platform that helps students find suitable teammates for hackathons and encourages innovation through teamwork.
 
-## 🔗 Project Links
+##  Project Links
 
 - **Live Website:** https://vercel.com/aryanrohada38-6461/hackmate/CLdYPsqYCG3MPZm5BWz2AZyz3b4r
 - **GitHub Repository:** https://github.com/aryanrohada/hackmate/edit/main/README.md
@@ -237,7 +172,7 @@ All team members contributed to planning, discussing ideas, and developing HackM
 
 
 
-## 🙌 Acknowledgements
+##  Acknowledgements
 
 We would like to thank the PVGCOET ACM Student Chapter for organizing HackMate and providing us with the opportunity to develop a solution to a real-world student problem.
 
